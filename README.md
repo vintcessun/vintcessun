@@ -1,10 +1,10 @@
-# Ziheng Wang · vintces
+# Ziheng Wang · 王子恒
 
 Undergraduate at the School of Informatics, Xiamen University. I study how agents manage context, retrieve skills and reproduce software over long tasks. I also build tools for running experiments on remote machines.
 
 厦门大学信息学院本科生。关注长程智能体如何管理上下文、按需检索技能，以及复现软件行为。
 
-[Research homepage](https://vintces.icu/) · [Hugging Face](https://huggingface.co/vintces/papers) · [Email](mailto:vintces@gmail.com)
+[Research homepage](https://vintces.icu/) · [Google Scholar](https://scholar.google.com/citations?user=1jrEeWUAAAAJ&hl=zh-CN) · [OpenReview](https://openreview.net/profile?id=%7EZiheng_Wang22) · [Hugging Face](https://huggingface.co/vintces/papers) · [Email](mailto:vintces@gmail.com)
 
 ## Research
 

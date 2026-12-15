@@ -1,16 +1,24 @@
-## 你好 🎉 欢迎你的到来！Welcome! 
+# Ziheng Wang · vintces
 
-虽然我自知自己的项目无法帮助到很多人，但是我仍然为此在努力学习。
+Undergraduate at the School of Informatics, Xiamen University. I study how agents manage context, retrieve skills and reproduce software over long tasks. I also build tools for running experiments on remote machines.
 
+厦门大学信息学院本科生。关注长程智能体如何管理上下文、按需检索技能，以及复现软件行为。
 
-## 关于我🕶 About me
-<p>我有一些喜欢用的语言 I have some frequent-used languages<p>
-<ul>
-  <li><b>Python：</b>写一些小脚本 python 是优选 For some small scripts, python is a good choice</li>
-  <li><b>Rust：</b>进行需要效率的程序的书写并且考虑安全性时 rust 是不错的选择 When you consider the safety and the excuting efficiency, rust is a choice that I think better than Cpp</li>
-  <li><b>C++：</b>自从用了 rust 之后有些抛弃了 After learning rust, cpp is ignored sometimes</li>
-  <li><b>C：</b>在学习linux源码的时候使用 Some time when reading the beautiful and huge linux kernel source code, I use C for some examples. Btw, it's no sense to add a new package unless it's working</li>
-</ul>
+[Research homepage](https://vintces.icu/) · [Hugging Face](https://huggingface.co/vintces/papers) · [Email](mailto:vintces@gmail.com)
 
-## Github Stats✨
-![Github Stats](https://github-readme-stats.vercel.app/api?username=vintcessun&show_icons=true&theme=dark&count_private=true)
+## Research
+
+<!-- papers -->
+- **Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents**  
+  2026-12 · [arXiv](https://arxiv.org/abs/2612.01681) · [Project](https://self-context.github.io/) · [Code](https://github.com/XMUDeepLIT/Self-Context)
+- **Just-in-Time Skill Retrieval via Long-Horizon State Tracking**  
+  2026-11 · [arXiv](https://arxiv.org/abs/2611.01701)
+- **ProgramGym: Scaling Training Environments for Long-Horizon Program Reproduction Agents**  
+  2026-10 · [arXiv](https://arxiv.org/abs/2610.13395) · [Project](https://programgym.github.io/) · [Code](https://github.com/Acm1011/ProgramGym)
+<!-- /papers -->
+
+## Projects
+
+- [Trestle](https://github.com/vintcessun/Trestle) — Run jobs, reserve GPUs and move files across servers from coding agents.
+- [EverCare](https://github.com/vintcessun/EverCare) — A mobile assistant that reads screens aloud and explains them in plain language for older adults.
+- [xi_cast](https://github.com/vintcessun/xi_cast) — An ESP32-S3 device that finds a TV and starts playing Chinese opera when plugged in.

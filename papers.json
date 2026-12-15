@@ -1,0 +1,63 @@
+[
+  {
+    "id": "2612.01681",
+    "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+    "authors": [
+      "Ziheng Wang",
+      "Chengyi Yang",
+      "Renxu Bao",
+      "Zhishang Xiang",
+      "Chengsong Huang",
+      "Wenhao Li",
+      "Junnan Zhu",
+      "Delai Qiu",
+      "Yining Wang",
+      "Shengping Liu",
+      "Jinsong Su"
+    ],
+    "date": "2026-12-01",
+    "updated": 1796128153000,
+    "code": "https://github.com/XMUDeepLIT/Self-Context",
+    "project": "https://self-context.github.io/"
+  },
+  {
+    "id": "2611.01701",
+    "title": "Just-in-Time Skill Retrieval via Long-Horizon State Tracking",
+    "authors": [
+      "Xin Lin",
+      "Ziheng Wang",
+      "Zerui Chen",
+      "Jiayao Ma",
+      "Zhimin Wei",
+      "Bingshuai Liu",
+      "Buchao Zhan",
+      "Qinggang Zhang",
+      "Jinsong Su"
+    ],
+    "date": "2026-11-01",
+    "updated": 1793522211000
+  },
+  {
+    "id": "2610.13395",
+    "title": "ProgramGym: Scaling Training Environments for Long-Horizon Program Reproduction Agents",
+    "authors": [
+      "Chengyi Yang",
+      "Renxu Bao",
+      "Jue Hou",
+      "Zongpei Teng",
+      "Ziheng Wang",
+      "Yujie Lin",
+      "Chengsong Huang",
+      "Junnan Zhu",
+      "Delai Qiu",
+      "Yining Wang",
+      "Shengping Liu",
+      "Fei Long",
+      "Jinsong Su"
+    ],
+    "date": "2026-10-09",
+    "updated": 1791544194000,
+    "code": "https://github.com/Acm1011/ProgramGym",
+    "project": "https://programgym.github.io/"
+  }
+]
